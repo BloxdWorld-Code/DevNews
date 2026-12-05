@@ -1,0 +1,13 @@
+{
+  "name": "devnews",
+  "version": "1.0.0",
+  "description": "DevNews - Where devs read the latest",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
