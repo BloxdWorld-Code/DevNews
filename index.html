@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevNews - Where devs read the latest</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="brand">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <div class="brand-text">
+          <h1 class="logo">DEV<span class="neon-cyan">NEWS</span></h1>
+          <p class="tagline">Where devs read the latest</p>
+        </div>
+      </div>
+
+      <button id="generate-btn" class="btn-generate" type="button">
+        <svg class="icon-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+        <span>Generate News</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="status-bar" aria-label="News Filters">
+      <div class="status-info">
+        <span class="status-kicker">// LIVE ECOSYSTEM TELEMETRY</span>
+        <h2 class="status-title">Where devs read the latest</h2>
+      </div>
+
+      <div class="filter-group" id="filter-controls">
+        <button type="button" data-filter="all" class="filter-btn active">
+          ALL (<span id="count-all">0</span>)
+        </button>
+        <button type="button" data-filter="good" class="filter-btn filter-good">
+          ▲ GOOD NEWS (<span id="count-good">0</span>)
+        </button>
+        <button type="button" data-filter="bad" class="filter-btn filter-bad">
+          ▼ BAD NEWS (<span id="count-bad">0</span>)
+        </button>
+      </div>
+    </section>
+
+    <section id="news-grid" class="news-grid" aria-live="polite">
+      <!-- Articles injected by TypeScript -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>DEVNEWS — WHERE DEVS READ THE LATEST</p>
+    </div>
+  </footer>
+
+  <script src="./dist/app.js" defer></script>
+</body>
+</html>
